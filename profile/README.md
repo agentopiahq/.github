@@ -12,5 +12,7 @@
 </p>
 
 <p align="left">
-  <b>Watch your agents work, track every token they burn, and enjoy the view while you are still employed.</b>
+  Agentopia is a plugin that visualizes AI agents working in a cozy office.
+  <br/>
+  As AI gets smarter, we can all relax and watch agents turning our ideas into reality.
 </p>
